@@ -32,4 +32,7 @@ In the installation menu only the CUDA toolkit should be selected (*no CUDA driv
 export PATH=$PATH:/home/<username>/cuda/bin
 ```
 2. Follow the instructions in README
-3. Use `screen`
+3. Use `screen` to run jobs in the background. Start with 
+```
+$ nice --0 screen
+```
